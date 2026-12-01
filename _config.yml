@@ -1,0 +1,17 @@
+# xor.technology — GitHub Pages settings
+# The sitemap (https://xor.technology/sitemap.xml) is built automatically by
+# jekyll-sitemap on every update: any .html page added to the repo is listed.
+url: https://xor.technology
+plugins:
+  - jekyll-sitemap
+
+# Keep the Google Search Console verification file out of the sitemap
+# (never delete that file — it keeps Search Console and Bing verified).
+defaults:
+  - scope:
+      path: "googleeb9f83f32490c43e.html"
+    values:
+      sitemap: false
+
+exclude:
+  - README.md
