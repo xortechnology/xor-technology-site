@@ -286,7 +286,7 @@ footer p{margin:0;max-width:44em}
         <p class="intro">They come from years of working on failed drives in a recovery lab, where the wrong click costs someone their data.</p>
         <div class="principles">
           <div class="pr"><span class="code">O_RDONLY</span><h3>Read, never write</h3><p>The drive being recovered is opened read-only, and recovered files can only be saved to a different drive.</p></div>
-          <div class="pr"><span class="code">SMART 05 · C5 · C6</span><h3>Health before scanning</h3><p>The drive's own health report is read first. A drive that reports failure isn't scanned, and one showing warning signs is imaged once instead of read over and over.</p></div>
+          <div class="pr"><span class="code">SMART 05 · C5 · C6</span><h3>Health before scanning</h3><p>The drive's own health report is read first. A drive that reports failure isn't scanned, and one showing warning signs is imaged once instead of read over and over. There is one exception: if an NVMe SSD's only reported fault is recorded data errors, the user is warned and can choose to scan it anyway.</p></div>
           <div class="pr"><span class="code">EXIT 0</span><h3>Know when to stop</h3><p>When a drive clicks, isn't detected or shows 0&nbsp;MB, software is the wrong tool. Ours says so and points to a lab.</p></div>
         </div>
       </div>
